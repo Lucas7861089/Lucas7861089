@@ -8,14 +8,12 @@ I’m a developer interested in web development, automation, and building useful
 
 
 
-Connect with me
+**Connect with me**
 
 <p align="left">
   <a href="https://github.com/Lucas7861089">
     <img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub" />
   </a>
-  <a href="https://github.com/Lucas7861089">GitHub — @Lucas7861089</a>
-  <br />
   <a href="https://x.com/Lucas7861089">
     <img src="https://cdn.simpleicons.org/x/ffffff" width="32" height="32" alt="X" />
   </a>
@@ -29,7 +27,7 @@ Connect with me
 
 
 
-Languages & Tools
+**Languages & Tools**
 
 <p align="left">
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="40" height="40" alt="Python" /></a>
@@ -45,7 +43,7 @@ Languages & Tools
 
 
 
-GitHub Statistics
+**GitHub Statistics**
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Lucas7861089&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
