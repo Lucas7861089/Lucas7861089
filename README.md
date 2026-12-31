@@ -10,10 +10,6 @@ I’m a developer interested in web development, automation, and building useful
 
 **Connect with me**
 
-<p align="left">
-  <a href="https://github.com/Lucas7861089">
-    <img src="https://skillicons.dev/icons?i=github" width="32" height="32" alt="GitHub" />
-  </a>
   <a href="https://x.com/Lucas7861089">
     <img src="https://cdn.simpleicons.org/x/ffffff" width="32" height="32" alt="X" />
   </a>
